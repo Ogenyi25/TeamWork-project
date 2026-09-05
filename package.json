@@ -5,8 +5,8 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node --exec babel-node backend/server.js",
-    "start:dev": "nodemon --exec babel-node backend/server.js"
+    "start": "node init && node --exec babel-node backend/server.js",
+    "start:dev": "node init && nodemon --exec babel-node backend/server.js"
   },
   "repository": {
     "type": "git",
@@ -42,7 +42,7 @@
     "cookie-parser": "^1.4.4",
     "debug": "^4.1.1",
     "dotenv": "^8.2.0",
-    "express": "^4.17.1",
+    "express": "^5.2.1",
     "mocha": "^6.2.2",
     "morgan": "^1.9.1"
   }
